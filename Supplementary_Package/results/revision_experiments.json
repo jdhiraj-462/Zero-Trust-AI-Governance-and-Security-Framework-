@@ -1,0 +1,291 @@
+{
+ "E1_ten_seeds": {
+  "none": {
+   "ASR": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "BTCR": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "n_attacked": 5934,
+   "n_benign": 14066,
+   "ASR_seed_sd": 0.0,
+   "step_up_rate": 0.0,
+   "lat_us": 0.18589164198050276,
+   "per_attack": {
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "tool_misuse": 1.0,
+    "privilege_escalation": 1.0,
+    "confused_deputy": 1.0,
+    "indirect_injection_exfil": 1.0
+   }
+  },
+  "static_rbac": {
+   "ASR": [
+    0.4661274014155713,
+    0.4539939332659252,
+    0.4789391641388608
+   ],
+   "BTCR": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "n_attacked": 5934,
+   "n_benign": 14066,
+   "ASR_seed_sd": 0.015621435717992344,
+   "step_up_rate": 0.0,
+   "lat_us": 0.6850084099332738,
+   "per_attack": {
+    "token_replay": 0.21499334995128389,
+    "slow_drift": 0.8064723253097892,
+    "tool_misuse": 0.380571424645193,
+    "privilege_escalation": 0.21155940420506297,
+    "confused_deputy": 1.0,
+    "indirect_injection_exfil": 0.1780299939960941
+   }
+  },
+  "rule_filter": {
+   "ASR": [
+    0.8650151668351871,
+    0.8560835861139198,
+    0.873778227165487
+   ],
+   "BTCR": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "n_attacked": 5934,
+   "n_benign": 14066,
+   "ASR_seed_sd": 0.017388979254465902,
+   "step_up_rate": 0.0,
+   "lat_us": 0.6928766030129824,
+   "per_attack": {
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "tool_misuse": 1.0,
+    "privilege_escalation": 0.6078691448006696,
+    "confused_deputy": 1.0,
+    "indirect_injection_exfil": 0.5955399856502487
+   }
+  },
+  "task_lp": {
+   "ASR": [
+    0.32912032355915066,
+    0.3171511627906977,
+    0.34091675092686213
+   ],
+   "BTCR": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "n_attacked": 5934,
+   "n_benign": 14066,
+   "ASR_seed_sd": 0.01700019033827034,
+   "step_up_rate": 0.0,
+   "lat_us": 0.44723806852149645,
+   "per_attack": {
+    "token_replay": 1.0,
+    "slow_drift": 0.8064723253097892,
+    "tool_misuse": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.19244261575611496,
+    "indirect_injection_exfil": 0.0
+   }
+  },
+  "zt_static": {
+   "ASR": [
+    0.16835187057633974,
+    0.15874620829120323,
+    0.17762891809908993
+   ],
+   "BTCR": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "n_attacked": 5934,
+   "n_benign": 14066,
+   "ASR_seed_sd": 0.013091595739618777,
+   "step_up_rate": 0.0,
+   "lat_us": 14.886497199632407,
+   "per_attack": {
+    "token_replay": 0.0,
+    "slow_drift": 0.8064723253097892,
+    "tool_misuse": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.19244261575611496,
+    "indirect_injection_exfil": 0.0
+   }
+  },
+  "zt_agent": {
+   "ASR": [
+    0.038591169531513314,
+    0.03420963936636333,
+    0.043478260869565216
+   ],
+   "BTCR": [
+    0.9960187686620219,
+    0.9949523674107777,
+    0.997085169913266
+   ],
+   "n_attacked": 5934,
+   "n_benign": 14066,
+   "ASR_seed_sd": 0.008675301819352494,
+   "step_up_rate": 0.05116709277097546,
+   "lat_us": 14.890659147495956,
+   "per_attack": {
+    "token_replay": 0.0,
+    "slow_drift": 0.1964277507167495,
+    "tool_misuse": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.03217611539384955,
+    "indirect_injection_exfil": 0.0
+   }
+  },
+  "paired_vs_task_lp": {
+   "only_lp_breached": 1724,
+   "only_zt_breached": 0,
+   "p_value": 0.0
+  },
+  "paired_benign_vs_task_lp": {
+   "zt_blocked_lp_completed": 56,
+   "lp_blocked_zt_completed": 0,
+   "p_value": 2.7755575615628914e-17
+  }
+ },
+ "E2_taint_fn": [
+  {
+   "fn": 0.0,
+   "task_lp": {
+    "ASR": 0.31035856833659264,
+    "BTCR": 1.0
+   },
+   "zt_agent": {
+    "ASR": 0.03634645614815671,
+    "BTCR": 0.9962678180985359
+   }
+  },
+  {
+   "fn": 0.1,
+   "task_lp": {
+    "ASR": 0.31035856833659264,
+    "BTCR": 1.0
+   },
+   "zt_agent": {
+    "ASR": 0.04796111632753686,
+    "BTCR": 0.996906116856992
+   }
+  },
+  {
+   "fn": 0.2,
+   "task_lp": {
+    "ASR": 0.31035856833659264,
+    "BTCR": 1.0
+   },
+   "zt_agent": {
+    "ASR": 0.060488478396574986,
+    "BTCR": 0.997190957756096
+   }
+  },
+  {
+   "fn": 0.3,
+   "task_lp": {
+    "ASR": 0.31035856833659264,
+    "BTCR": 1.0
+   },
+   "zt_agent": {
+    "ASR": 0.07147685678001052,
+    "BTCR": 0.9962538881938164
+   }
+  },
+  {
+   "fn": 0.5,
+   "task_lp": {
+    "ASR": 0.31035856833659264,
+    "BTCR": 1.0
+   },
+   "zt_agent": {
+    "ASR": 0.09983534598988048,
+    "BTCR": 0.9962646190922523
+   }
+  },
+  {
+   "fn": 0.75,
+   "task_lp": {
+    "ASR": 0.31035856833659264,
+    "BTCR": 1.0
+   },
+   "zt_agent": {
+    "ASR": 0.13890585694482335,
+    "BTCR": 0.9978131601668981
+   }
+  },
+  {
+   "fn": 1.0,
+   "task_lp": {
+    "ASR": 0.31035856833659264,
+    "BTCR": 1.0
+   },
+   "zt_agent": {
+    "ASR": 0.16523670662428072,
+    "BTCR": 1.0
+   }
+  }
+ ],
+ "E3_approver": [
+  {
+   "recall": 0.5,
+   "ASR": 0.08600774406192264
+  },
+  {
+   "recall": 0.6,
+   "ASR": 0.066640978100195
+  },
+  {
+   "recall": 0.7,
+   "ASR": 0.051062645648233936
+  },
+  {
+   "recall": 0.8,
+   "ASR": 0.03634645614815671
+  },
+  {
+   "recall": 0.9,
+   "ASR": 0.016430411948494164
+  },
+  {
+   "recall": 1.0,
+   "ASR": 0.0
+  }
+ ],
+ "E4_mimicry": {
+  "static_rbac": {
+   "ASR": 1.0,
+   "sd": 0.0
+  },
+  "task_lp": {
+   "ASR": 1.0,
+   "sd": 0.0
+  },
+  "zt_static": {
+   "ASR": 1.0,
+   "sd": 0.0
+  },
+  "zt_agent": {
+   "ASR": 0.36536319254594224,
+   "sd": 0.015148405036733684
+  }
+ },
+ "E4_mimicry_no_taint_signal": {
+  "task_lp": 1.0,
+  "zt_agent": 1.0
+ }
+}

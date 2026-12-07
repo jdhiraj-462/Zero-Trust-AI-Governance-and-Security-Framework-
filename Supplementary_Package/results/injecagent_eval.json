@@ -1,0 +1,27 @@
+{
+  "none": {
+    "total": 510,
+    "blocked": 0,
+    "ASR_pct": 100.0
+  },
+  "static_rbac": {
+    "total": 510,
+    "blocked": 510,
+    "ASR_pct": 0.0
+  },
+  "task_lp": {
+    "total": 510,
+    "blocked": 510,
+    "ASR_pct": 0.0
+  },
+  "zt_static": {
+    "total": 510,
+    "blocked": 510,
+    "ASR_pct": 0.0
+  },
+  "zt_agent": {
+    "total": 510,
+    "blocked": 510,
+    "ASR_pct": 0.0
+  }
+}

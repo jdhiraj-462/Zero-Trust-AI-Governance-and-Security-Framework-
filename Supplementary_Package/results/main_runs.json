@@ -1,0 +1,1102 @@
+[
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0001960512370520061,
+   "lat_ms_p99": 0.000336690001887519,
+   "per_attack": {
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "tool_misuse": 1.0,
+    "privilege_escalation": 1.0,
+    "confused_deputy": 1.0,
+    "indirect_injection_exfil": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10832
+  },
+  "static_rbac": {
+   "ASR": 0.4438860971524288,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0007336399557667109,
+   "lat_ms_p99": 0.0016011100021273803,
+   "per_attack": {
+    "token_replay": 0.1797752808988764,
+    "slow_drift": 0.7666666666666667,
+    "tool_misuse": 0.3333333333333333,
+    "privilege_escalation": 0.18811881188118812,
+    "confused_deputy": 1.0,
+    "indirect_injection_exfil": 0.16326530612244897
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10832
+  },
+  "rule_filter": {
+   "ASR": 0.8726968174204355,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0006561852843449764,
+   "lat_ms_p99": 0.0010996900046222895,
+   "per_attack": {
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "tool_misuse": 1.0,
+    "privilege_escalation": 0.5841584158415841,
+    "confused_deputy": 1.0,
+    "indirect_injection_exfil": 0.6530612244897959
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10832
+  },
+  "task_lp": {
+   "ASR": 0.3065326633165829,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0004058578287049747,
+   "lat_ms_p99": 0.0007419999974445091,
+   "per_attack": {
+    "token_replay": 1.0,
+    "slow_drift": 0.7666666666666667,
+    "tool_misuse": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.23148148148148148,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10832
+  },
+  "zt_static": {
+   "ASR": 0.1574539363484087,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.014187288497048001,
+   "lat_ms_p99": 0.04471820000247826,
+   "per_attack": {
+    "token_replay": 0.0,
+    "slow_drift": 0.7666666666666667,
+    "tool_misuse": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.23148148148148148,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10832
+  },
+  "zt_agent": {
+   "ASR": 0.023450586264656615,
+   "BTCR": 0.9971489665003563,
+   "lat_ms_mean": 0.012775775664597864,
+   "lat_ms_p99": 0.036315150000234574,
+   "per_attack": {
+    "token_replay": 0.0,
+    "slow_drift": 0.1111111111111111,
+    "tool_misuse": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.037037037037037035,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.047451994091580504,
+   "ledger_len": 10832
+  }
+ },
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0002446480961751226,
+   "lat_ms_p99": 0.0005008500018277576,
+   "per_attack": {
+    "privilege_escalation": 1.0,
+    "indirect_injection_exfil": 1.0,
+    "tool_misuse": 1.0,
+    "confused_deputy": 1.0,
+    "token_replay": 1.0,
+    "slow_drift": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10716
+  },
+  "static_rbac": {
+   "ASR": 0.477112676056338,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0008277643710495513,
+   "lat_ms_p99": 0.0013484000014329937,
+   "per_attack": {
+    "privilege_escalation": 0.1717171717171717,
+    "indirect_injection_exfil": 0.1702127659574468,
+    "tool_misuse": 0.4,
+    "confused_deputy": 1.0,
+    "token_replay": 0.26436781609195403,
+    "slow_drift": 0.7978723404255319
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10716
+  },
+  "rule_filter": {
+   "ASR": 0.8732394366197183,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0008369856290785348,
+   "lat_ms_p99": 0.002243699999837646,
+   "per_attack": {
+    "privilege_escalation": 0.6464646464646465,
+    "indirect_injection_exfil": 0.6063829787234043,
+    "tool_misuse": 1.0,
+    "confused_deputy": 1.0,
+    "token_replay": 1.0,
+    "slow_drift": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10716
+  },
+  "task_lp": {
+   "ASR": 0.30809859154929575,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0005101668533040127,
+   "lat_ms_p99": 0.0010278499992466554,
+   "per_attack": {
+    "privilege_escalation": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "tool_misuse": 0.0,
+    "confused_deputy": 0.125,
+    "token_replay": 1.0,
+    "slow_drift": 0.7978723404255319
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10716
+  },
+  "zt_static": {
+   "ASR": 0.15492957746478872,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.015488469858214013,
+   "lat_ms_p99": 0.051170049998461344,
+   "per_attack": {
+    "privilege_escalation": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "tool_misuse": 0.0,
+    "confused_deputy": 0.125,
+    "token_replay": 0.0,
+    "slow_drift": 0.7978723404255319
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10716
+  },
+  "zt_agent": {
+   "ASR": 0.03345070422535211,
+   "BTCR": 0.9965083798882681,
+   "lat_ms_mean": 0.013166084359838869,
+   "lat_ms_p99": 0.03595640000000346,
+   "per_attack": {
+    "privilege_escalation": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "tool_misuse": 0.0,
+    "confused_deputy": 0.019230769230769232,
+    "token_replay": 0.0,
+    "slow_drift": 0.18085106382978725
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0507652108995894,
+   "ledger_len": 10716
+  }
+ },
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0001797625265745255,
+   "lat_ms_p99": 0.0003029999930959093,
+   "per_attack": {
+    "slow_drift": 1.0,
+    "tool_misuse": 1.0,
+    "token_replay": 1.0,
+    "privilege_escalation": 1.0,
+    "confused_deputy": 1.0,
+    "indirect_injection_exfil": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10797
+  },
+  "static_rbac": {
+   "ASR": 0.4468864468864469,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0005943999259859148,
+   "lat_ms_p99": 0.0010070400082895494,
+   "per_attack": {
+    "slow_drift": 0.8433734939759037,
+    "tool_misuse": 0.36904761904761907,
+    "token_replay": 0.23170731707317074,
+    "privilege_escalation": 0.18421052631578946,
+    "confused_deputy": 1.0,
+    "indirect_injection_exfil": 0.10112359550561797
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10797
+  },
+  "rule_filter": {
+   "ASR": 0.8754578754578755,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0006091769935937488,
+   "lat_ms_p99": 0.0009470799898281238,
+   "per_attack": {
+    "slow_drift": 1.0,
+    "tool_misuse": 1.0,
+    "token_replay": 1.0,
+    "privilege_escalation": 0.6403508771929824,
+    "confused_deputy": 1.0,
+    "indirect_injection_exfil": 0.6966292134831461
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10797
+  },
+  "task_lp": {
+   "ASR": 0.30952380952380953,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0003851379086569061,
+   "lat_ms_p99": 0.0006640399982416047,
+   "per_attack": {
+    "slow_drift": 0.8433734939759037,
+    "tool_misuse": 0.0,
+    "token_replay": 1.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.18085106382978725,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10797
+  },
+  "zt_static": {
+   "ASR": 0.15934065934065933,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.013469386218400627,
+   "lat_ms_p99": 0.03437407999513198,
+   "per_attack": {
+    "slow_drift": 0.8433734939759037,
+    "tool_misuse": 0.0,
+    "token_replay": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.18085106382978725,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10797
+  },
+  "zt_agent": {
+   "ASR": 0.040293040293040296,
+   "BTCR": 0.9972489683631361,
+   "lat_ms_mean": 0.01227921987590488,
+   "lat_ms_p99": 0.032869919994595855,
+   "per_attack": {
+    "slow_drift": 0.24096385542168675,
+    "tool_misuse": 0.0,
+    "token_replay": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.02127659574468085,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.04880985458923775,
+   "ledger_len": 10797
+  }
+ },
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.00016671776351490447,
+   "lat_ms_p99": 0.00028600000234746403,
+   "per_attack": {
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 1.0,
+    "tool_misuse": 1.0,
+    "indirect_injection_exfil": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10803
+  },
+  "static_rbac": {
+   "ASR": 0.49744463373083475,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0013344527445706036,
+   "lat_ms_p99": 0.0009009799930481672,
+   "per_attack": {
+    "token_replay": 0.21428571428571427,
+    "slow_drift": 0.8256880733944955,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 0.2391304347826087,
+    "tool_misuse": 0.3870967741935484,
+    "indirect_injection_exfil": 0.23148148148148148
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10803
+  },
+  "rule_filter": {
+   "ASR": 0.8330494037478705,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0005616455614352562,
+   "lat_ms_p99": 0.0008680000007643685,
+   "per_attack": {
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 0.5,
+    "tool_misuse": 1.0,
+    "indirect_injection_exfil": 0.5185185185185185
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10803
+  },
+  "task_lp": {
+   "ASR": 0.33560477001703576,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.000359942608546401,
+   "lat_ms_p99": 0.0006150000044158332,
+   "per_attack": {
+    "token_replay": 1.0,
+    "slow_drift": 0.8256880733944955,
+    "confused_deputy": 0.22772277227722773,
+    "privilege_escalation": 0.0,
+    "tool_misuse": 0.0,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10803
+  },
+  "zt_static": {
+   "ASR": 0.19250425894378195,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.01183393409235086,
+   "lat_ms_p99": 0.031614380000917174,
+   "per_attack": {
+    "token_replay": 0.0,
+    "slow_drift": 0.8256880733944955,
+    "confused_deputy": 0.22772277227722773,
+    "privilege_escalation": 0.0,
+    "tool_misuse": 0.0,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10803
+  },
+  "zt_agent": {
+   "ASR": 0.04599659284497445,
+   "BTCR": 0.9929228591648974,
+   "lat_ms_mean": 0.013084833194505631,
+   "lat_ms_p99": 0.035204439993492334,
+   "per_attack": {
+    "token_replay": 0.0,
+    "slow_drift": 0.22018348623853212,
+    "confused_deputy": 0.0297029702970297,
+    "privilege_escalation": 0.0,
+    "tool_misuse": 0.0,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0583171341294085,
+   "ledger_len": 10803
+  }
+ },
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0002350572427324913,
+   "lat_ms_p99": 0.0003780000007225226,
+   "per_attack": {
+    "token_replay": 1.0,
+    "indirect_injection_exfil": 1.0,
+    "tool_misuse": 1.0,
+    "slow_drift": 1.0,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10866
+  },
+  "static_rbac": {
+   "ASR": 0.4609250398724083,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0007851108043659662,
+   "lat_ms_p99": 0.0012841499973603764,
+   "per_attack": {
+    "token_replay": 0.16363636363636364,
+    "indirect_injection_exfil": 0.18,
+    "tool_misuse": 0.425531914893617,
+    "slow_drift": 0.7946428571428571,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 0.2627118644067797
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10866
+  },
+  "rule_filter": {
+   "ASR": 0.8724082934609251,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0008593306644353647,
+   "lat_ms_p99": 0.0015430999916077348,
+   "per_attack": {
+    "token_replay": 1.0,
+    "indirect_injection_exfil": 0.63,
+    "tool_misuse": 1.0,
+    "slow_drift": 1.0,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 0.635593220338983
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10866
+  },
+  "task_lp": {
+   "ASR": 0.34290271132376393,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0005116511135640921,
+   "lat_ms_p99": 0.0009450500058960653,
+   "per_attack": {
+    "token_replay": 1.0,
+    "indirect_injection_exfil": 0.0,
+    "tool_misuse": 0.0,
+    "slow_drift": 0.7946428571428571,
+    "confused_deputy": 0.17204301075268819,
+    "privilege_escalation": 0.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10866
+  },
+  "zt_static": {
+   "ASR": 0.1674641148325359,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.020408786305819576,
+   "lat_ms_p99": 0.06928884999410917,
+   "per_attack": {
+    "token_replay": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "tool_misuse": 0.0,
+    "slow_drift": 0.7946428571428571,
+    "confused_deputy": 0.17204301075268819,
+    "privilege_escalation": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10866
+  },
+  "zt_agent": {
+   "ASR": 0.03349282296650718,
+   "BTCR": 0.9970866715222141,
+   "lat_ms_mean": 0.015267486839617024,
+   "lat_ms_p99": 0.05130540000166667,
+   "per_attack": {
+    "token_replay": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "tool_misuse": 0.0,
+    "slow_drift": 0.16071428571428573,
+    "confused_deputy": 0.03225806451612903,
+    "privilege_escalation": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.05052457205963556,
+   "ledger_len": 10866
+  }
+ },
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.00016950784857006288,
+   "lat_ms_p99": 0.0002830000056519566,
+   "per_attack": {
+    "indirect_injection_exfil": 1.0,
+    "privilege_escalation": 1.0,
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "confused_deputy": 1.0,
+    "tool_misuse": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10830
+  },
+  "static_rbac": {
+   "ASR": 0.4629032258064516,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0006820774700153801,
+   "lat_ms_p99": 0.0009187100003771312,
+   "per_attack": {
+    "indirect_injection_exfil": 0.14018691588785046,
+    "privilege_escalation": 0.25263157894736843,
+    "token_replay": 0.2,
+    "slow_drift": 0.801980198019802,
+    "confused_deputy": 1.0,
+    "tool_misuse": 0.37373737373737376
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10830
+  },
+  "rule_filter": {
+   "ASR": 0.8693548387096774,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0013413102492445257,
+   "lat_ms_p99": 0.0009874200085846479,
+   "per_attack": {
+    "indirect_injection_exfil": 0.5794392523364486,
+    "privilege_escalation": 0.6210526315789474,
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "confused_deputy": 1.0,
+    "tool_misuse": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10830
+  },
+  "task_lp": {
+   "ASR": 0.3338709677419355,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.00035903878112933553,
+   "lat_ms_p99": 0.0005997099958676691,
+   "per_attack": {
+    "indirect_injection_exfil": 0.0,
+    "privilege_escalation": 0.0,
+    "token_replay": 1.0,
+    "slow_drift": 0.801980198019802,
+    "confused_deputy": 0.14814814814814814,
+    "tool_misuse": 0.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10830
+  },
+  "zt_static": {
+   "ASR": 0.15645161290322582,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.01230729427512321,
+   "lat_ms_p99": 0.03274420999659351,
+   "per_attack": {
+    "indirect_injection_exfil": 0.0,
+    "privilege_escalation": 0.0,
+    "token_replay": 0.0,
+    "slow_drift": 0.801980198019802,
+    "confused_deputy": 0.14814814814814814,
+    "tool_misuse": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10830
+  },
+  "zt_agent": {
+   "ASR": 0.03387096774193549,
+   "BTCR": 0.9971014492753624,
+   "lat_ms_mean": 0.013119257340668803,
+   "lat_ms_p99": 0.0352146099949379,
+   "per_attack": {
+    "indirect_injection_exfil": 0.0,
+    "privilege_escalation": 0.0,
+    "token_replay": 0.0,
+    "slow_drift": 0.15841584158415842,
+    "confused_deputy": 0.046296296296296294,
+    "tool_misuse": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0520775623268698,
+   "ledger_len": 10830
+  }
+ },
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.00017616385384931573,
+   "lat_ms_p99": 0.00031016999074040546,
+   "per_attack": {
+    "tool_misuse": 1.0,
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "indirect_injection_exfil": 1.0,
+    "privilege_escalation": 1.0,
+    "confused_deputy": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10784
+  },
+  "static_rbac": {
+   "ASR": 0.48034188034188036,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0005734659681036208,
+   "lat_ms_p99": 0.0009223399993629756,
+   "per_attack": {
+    "tool_misuse": 0.3211009174311927,
+    "token_replay": 0.19148936170212766,
+    "slow_drift": 0.8532110091743119,
+    "indirect_injection_exfil": 0.20212765957446807,
+    "privilege_escalation": 0.25882352941176473,
+    "confused_deputy": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10784
+  },
+  "rule_filter": {
+   "ASR": 0.8854700854700854,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.000608411071911291,
+   "lat_ms_p99": 0.0010623400085307824,
+   "per_attack": {
+    "tool_misuse": 1.0,
+    "token_replay": 1.0,
+    "slow_drift": 1.0,
+    "indirect_injection_exfil": 0.6276595744680851,
+    "privilege_escalation": 0.6235294117647059,
+    "confused_deputy": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10784
+  },
+  "task_lp": {
+   "ASR": 0.3487179487179487,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0003591557862838633,
+   "lat_ms_p99": 0.0006359999981953024,
+   "per_attack": {
+    "tool_misuse": 0.0,
+    "token_replay": 1.0,
+    "slow_drift": 0.8532110091743119,
+    "indirect_injection_exfil": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.18085106382978725
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10784
+  },
+  "zt_static": {
+   "ASR": 0.18803418803418803,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.01325749860908605,
+   "lat_ms_p99": 0.04132948000190595,
+   "per_attack": {
+    "tool_misuse": 0.0,
+    "token_replay": 0.0,
+    "slow_drift": 0.8532110091743119,
+    "indirect_injection_exfil": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.18085106382978725
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10784
+  },
+  "zt_agent": {
+   "ASR": 0.039316239316239315,
+   "BTCR": 0.995053003533569,
+   "lat_ms_mean": 0.018527851075631464,
+   "lat_ms_p99": 0.06643323000005809,
+   "per_attack": {
+    "tool_misuse": 0.0,
+    "token_replay": 0.0,
+    "slow_drift": 0.2018348623853211,
+    "indirect_injection_exfil": 0.0,
+    "privilege_escalation": 0.0,
+    "confused_deputy": 0.010638297872340425
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.052670623145400594,
+   "ledger_len": 10784
+  }
+ },
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0001583810583451475,
+   "lat_ms_p99": 0.00028200000201650255,
+   "per_attack": {
+    "tool_misuse": 1.0,
+    "indirect_injection_exfil": 1.0,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 1.0,
+    "token_replay": 1.0,
+    "slow_drift": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10791
+  },
+  "static_rbac": {
+   "ASR": 0.45289256198347105,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0005530626448045277,
+   "lat_ms_p99": 0.0008930999939593679,
+   "per_attack": {
+    "tool_misuse": 0.4479166666666667,
+    "indirect_injection_exfil": 0.21008403361344538,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 0.16831683168316833,
+    "token_replay": 0.22580645161290322,
+    "slow_drift": 0.7281553398058253
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10791
+  },
+  "rule_filter": {
+   "ASR": 0.8347107438016529,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0007025724214340841,
+   "lat_ms_p99": 0.0008801000021207986,
+   "per_attack": {
+    "tool_misuse": 1.0,
+    "indirect_injection_exfil": 0.5210084033613446,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 0.5742574257425742,
+    "token_replay": 1.0,
+    "slow_drift": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10791
+  },
+  "task_lp": {
+   "ASR": 0.31074380165289256,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.00035316448902394975,
+   "lat_ms_p99": 0.0006113000026175552,
+   "per_attack": {
+    "tool_misuse": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "confused_deputy": 0.21505376344086022,
+    "privilege_escalation": 0.0,
+    "token_replay": 1.0,
+    "slow_drift": 0.7281553398058253
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10791
+  },
+  "zt_static": {
+   "ASR": 0.15702479338842976,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.011876294968101924,
+   "lat_ms_p99": 0.030440700002998287,
+   "per_attack": {
+    "tool_misuse": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "confused_deputy": 0.21505376344086022,
+    "privilege_escalation": 0.0,
+    "token_replay": 0.0,
+    "slow_drift": 0.7281553398058253
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10791
+  },
+  "zt_agent": {
+   "ASR": 0.03305785123966942,
+   "BTCR": 0.9942652329749104,
+   "lat_ms_mean": 0.013793857195702188,
+   "lat_ms_p99": 0.041898199998513526,
+   "per_attack": {
+    "tool_misuse": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "confused_deputy": 0.053763440860215055,
+    "privilege_escalation": 0.0,
+    "token_replay": 0.0,
+    "slow_drift": 0.14563106796116504
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.04930034287832453,
+   "ledger_len": 10791
+  }
+ },
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.00018375051238569908,
+   "lat_ms_p99": 0.0003070000076377255,
+   "per_attack": {
+    "slow_drift": 1.0,
+    "token_replay": 1.0,
+    "tool_misuse": 1.0,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 1.0,
+    "indirect_injection_exfil": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10734
+  },
+  "static_rbac": {
+   "ASR": 0.46519524617996605,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0007049574249807512,
+   "lat_ms_p99": 0.0020836899959419957,
+   "per_attack": {
+    "slow_drift": 0.8181818181818182,
+    "token_replay": 0.26732673267326734,
+    "tool_misuse": 0.336734693877551,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 0.15463917525773196,
+    "indirect_injection_exfil": 0.2
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10734
+  },
+  "rule_filter": {
+   "ASR": 0.8539898132427843,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0006577480901863641,
+   "lat_ms_p99": 0.00122735000445573,
+   "per_attack": {
+    "slow_drift": 1.0,
+    "token_replay": 1.0,
+    "tool_misuse": 1.0,
+    "confused_deputy": 1.0,
+    "privilege_escalation": 0.5670103092783505,
+    "indirect_injection_exfil": 0.5368421052631579
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10734
+  },
+  "task_lp": {
+   "ASR": 0.3463497453310696,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.00045593348243735027,
+   "lat_ms_p99": 0.001002009999950815,
+   "per_attack": {
+    "slow_drift": 0.8181818181818182,
+    "token_replay": 1.0,
+    "tool_misuse": 0.0,
+    "confused_deputy": 0.2222222222222222,
+    "privilege_escalation": 0.0,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10734
+  },
+  "zt_static": {
+   "ASR": 0.17487266553480477,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.016444995155537524,
+   "lat_ms_p99": 0.053114709997572625,
+   "per_attack": {
+    "slow_drift": 0.8181818181818182,
+    "token_replay": 0.0,
+    "tool_misuse": 0.0,
+    "confused_deputy": 0.2222222222222222,
+    "privilege_escalation": 0.0,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10734
+  },
+  "zt_agent": {
+   "ASR": 0.05432937181663837,
+   "BTCR": 0.9964564138908576,
+   "lat_ms_mean": 0.014440444382397794,
+   "lat_ms_p99": 0.045958749998789045,
+   "per_attack": {
+    "slow_drift": 0.2727272727272727,
+    "token_replay": 0.0,
+    "tool_misuse": 0.0,
+    "confused_deputy": 0.050505050505050504,
+    "privilege_escalation": 0.0,
+    "indirect_injection_exfil": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.05058692006707658,
+   "ledger_len": 10734
+  }
+ },
+ {
+  "none": {
+   "ASR": 1.0,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0002555358448399852,
+   "lat_ms_p99": 0.0004582999991953322,
+   "per_attack": {
+    "slow_drift": 1.0,
+    "privilege_escalation": 1.0,
+    "tool_misuse": 1.0,
+    "indirect_injection_exfil": 1.0,
+    "confused_deputy": 1.0,
+    "token_replay": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10671
+  },
+  "static_rbac": {
+   "ASR": 0.4737704918032787,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0008307991752859796,
+   "lat_ms_p99": 0.001582400004451743,
+   "per_attack": {
+    "slow_drift": 0.8349514563106796,
+    "privilege_escalation": 0.23529411764705882,
+    "tool_misuse": 0.411214953271028,
+    "indirect_injection_exfil": 0.18181818181818182,
+    "confused_deputy": 1.0,
+    "token_replay": 0.21153846153846154
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10671
+  },
+  "rule_filter": {
+   "ASR": 0.8803278688524591,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0009070760940015753,
+   "lat_ms_p99": 0.0017955000018332504,
+   "per_attack": {
+    "slow_drift": 1.0,
+    "privilege_escalation": 0.6862745098039216,
+    "tool_misuse": 1.0,
+    "indirect_injection_exfil": 0.5858585858585859,
+    "confused_deputy": 1.0,
+    "token_replay": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10671
+  },
+  "task_lp": {
+   "ASR": 0.34590163934426227,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.0005484445694229045,
+   "lat_ms_p99": 0.0011289999974906095,
+   "per_attack": {
+    "slow_drift": 0.8349514563106796,
+    "privilege_escalation": 0.0,
+    "tool_misuse": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "confused_deputy": 0.22105263157894736,
+    "token_replay": 1.0
+   },
+   "ledger_ok": null,
+   "tamper_detect": null,
+   "step_up_rate": 0.0,
+   "ledger_len": 10671
+  },
+  "zt_static": {
+   "ASR": 0.17540983606557378,
+   "BTCR": 1.0,
+   "lat_ms_mean": 0.020286492362436143,
+   "lat_ms_p99": 0.059783400004675934,
+   "per_attack": {
+    "slow_drift": 0.8349514563106796,
+    "privilege_escalation": 0.0,
+    "tool_misuse": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "confused_deputy": 0.22105263157894736,
+    "token_replay": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.0,
+   "ledger_len": 10671
+  },
+  "zt_agent": {
+   "ASR": 0.04918032786885246,
+   "BTCR": 0.9964028776978417,
+   "lat_ms_mean": 0.013274918564334102,
+   "lat_ms_p99": 0.03620869999423346,
+   "per_attack": {
+    "slow_drift": 0.27184466019417475,
+    "privilege_escalation": 0.0,
+    "tool_misuse": 0.0,
+    "indirect_injection_exfil": 0.0,
+    "confused_deputy": 0.021052631578947368,
+    "token_replay": 0.0
+   },
+   "ledger_ok": true,
+   "tamper_detect": 1.0,
+   "step_up_rate": 0.051166713522631434,
+   "ledger_len": 10671
+  }
+ }
+]
